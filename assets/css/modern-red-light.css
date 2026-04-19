@@ -1281,3 +1281,106 @@ header .menus-container .notification a:focus {
     border-color: #a6823f;
     color: #120e08;
 }
+
+/* Board card color differentiation while keeping premium theme */
+
+#board .task-board[class*="color-"],
+#board .task-summary-container[class*="color-"] {
+    color: #241c12;
+}
+
+#board .task-board.color-yellow,
+#board .task-summary-container.color-yellow {
+    background: #f7ebce;
+    border-color: #d8b15a;
+}
+
+#board .task-board.color-blue,
+#board .task-summary-container.color-blue {
+    background: #dee9f7;
+    border-color: #7f9fc5;
+}
+
+#board .task-board.color-green,
+#board .task-summary-container.color-green {
+    background: #dfeedf;
+    border-color: #78a67f;
+}
+
+#board .task-board.color-purple,
+#board .task-summary-container.color-purple {
+    background: #eadff2;
+    border-color: #9d82c2;
+}
+
+#board .task-board.color-red,
+#board .task-summary-container.color-red {
+    background: #f4dddd;
+    border-color: #c8817e;
+}
+
+#board .task-board.color-orange,
+#board .task-summary-container.color-orange {
+    background: #f4e4d3;
+    border-color: #cf9b67;
+}
+
+#board .task-board.color-grey,
+#board .task-summary-container.color-grey {
+    background: #e6e7e8;
+    border-color: #9ca3ac;
+}
+
+#board .task-board.color-brown,
+#board .task-summary-container.color-brown {
+    background: #e8ddd3;
+    border-color: #a27c5d;
+}
+
+#board .task-board.color-deep_orange,
+#board .task-summary-container.color-deep_orange {
+    background: #f5ddd1;
+    border-color: #c27e58;
+}
+
+#board .task-board.color-dark_grey,
+#board .task-summary-container.color-dark_grey {
+    background: #dfe3e7;
+    border-color: #7f8e99;
+}
+
+#board .task-board.color-pink,
+#board .task-summary-container.color-pink {
+    background: #f6dfe8;
+    border-color: #c67f98;
+}
+
+#board .task-board.color-teal,
+#board .task-summary-container.color-teal {
+    background: #dcefee;
+    border-color: #72a49f;
+}
+
+#board .task-board.color-cyan,
+#board .task-summary-container.color-cyan {
+    background: #dbedf3;
+    border-color: #72a9ba;
+}
+
+#board .task-board.color-lime,
+#board .task-summary-container.color-lime {
+    background: #edf3d9;
+    border-color: #a7ba62;
+}
+
+#board .task-board.color-light_green,
+#board .task-summary-container.color-light_green {
+    background: #e3f0de;
+    border-color: #89ab73;
+}
+
+#board .task-board.color-amber,
+#board .task-summary-container.color-amber {
+    background: #f8ecca;
+    border-color: #d4a24c;
+}
