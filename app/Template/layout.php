@@ -20,6 +20,7 @@
         <?php else: ?>
             <?= $this->asset->css('assets/css/light.min.css') ?>
         <?php endif ?>
+        <?= $this->asset->css('assets/css/modern-red-light.css') ?>
         <?= $this->asset->css('assets/css/print.min.css', true, 'print') ?>
         <?= $this->asset->customCss() ?>
 
@@ -40,11 +41,11 @@
 
         <title>
             <?php if (isset($page_title)): ?>
-                <?= $this->text->e($page_title) ?>
+                <?= $this->text->e($page_title) ?> · 4iStudios
             <?php elseif (isset($title)): ?>
-                <?= $this->text->e($title) ?>
+                <?= $this->text->e($title) ?> · 4iStudios
             <?php else: ?>
-                Kanboard
+                4iStudios Workboard
             <?php endif ?>
         </title>
 

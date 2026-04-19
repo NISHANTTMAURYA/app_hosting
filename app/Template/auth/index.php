@@ -1,5 +1,13 @@
 <div class="form-login">
 
+    <div class="brand-login">
+        <img src="<?= $this->url->dir() ?>assets/img/logo.svg" alt="4iStudios" class="brand-login-image">
+        <div class="brand-login-text">
+            <strong>4iStudios</strong>
+            <span>Workspace Portal</span>
+        </div>
+    </div>
+
     <?= $this->hook->render('template:auth:login-form:before') ?>
 
     <?php if (isset($errors['login'])): ?>

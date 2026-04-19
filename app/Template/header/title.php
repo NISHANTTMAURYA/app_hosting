@@ -1,6 +1,14 @@
 <h1>
     <span class="logo">
-        <?= $this->url->link('K<span>B</span>', 'DashboardController', 'show', array(), false, '', t('Dashboard')) ?>
+        <?= $this->url->link(
+            '<img src="'.$this->url->dir().'assets/img/logo.svg" alt="4iStudios" class="brand-logo-image">',
+            'DashboardController',
+            'show',
+            array(),
+            false,
+            'brand-logo-link',
+            t('4iStudios Dashboard')
+        ) ?>
     </span>
     <span class="title">
         <?php if (! empty($project) && ! empty($task)): ?>
